@@ -41,8 +41,9 @@ const translations = {
     fajarmandiriDesc: "Mendirikan dan saat ini mengelola bisnis layanan fotokopi dan digital, fokus melayani komunitas lokal dengan layanan dokumen berkualitas dan solusi digital.",
     qwareFounder: "Founder QWare.id",
     qwareDesc: "Meluncurkan QWare.id untuk menyediakan solusi perangkat lunak bagi UMKM, spesialisasi dalam sistem POS, manajemen inventori, dan tools otomasi bisnis.",
-    ptKuassaApplication: "PT Kuassa - Lamaran Kerja",
-    ptKuassaDesc: "Melamar posisi di PT Kuassa, perusahaan plugin audio terkenal. Meskipun skill belum sepenuhnya match dengan kebutuhan mereka saat itu, ini adalah pengalaman belajar yang berharga di industri software audio.",
+    georgeSyntaxPioneer: "Perintis Software Umum — George Syntax",
+    georgeSyntaxDesc: "Ngamimitian sareng ngembangkeun rupa-rupa parangkat lunak umum ngalangkungan platform toko digital George Syntax.",
+    georgeSyntaxStore: "Buka Toko George Syntax",
     arvinStudio: "Arvin Studio",
     arvinStudioDesc: "Bekerja di Arvin Studio, mendapat pengalaman dalam proyek kreatif dan produksi multimedia, meningkatkan skill teknis dan kreatif saya.",
     hurtrockMusic: "Hurtrock Music Store",
@@ -141,7 +142,7 @@ const translations = {
     
     // Footer
     footerTagline: "Entrepreneur • Developer • Musisi",
-    copyright: "© 2025 Fajar Julyana. Hak cipta dilindungi undang-undang.",
+    copyright: "© 2026 Fajar Julyana. Hak cipta dilindungi undang-undang.",
     
     // Time periods
     present: "Sekarang",
@@ -190,8 +191,9 @@ const translations = {
     fajarmandiriDesc: "Founded and currently manage a photocopy and digital services business, focusing on serving the local community with quality document services and digital solutions.",
     qwareFounder: "Founder of QWare.id",
     qwareDesc: "Launched QWare.id to provide software solutions for SMEs, specializing in POS systems, inventory management, and business automation tools.",
-    ptKuassaApplication: "PT Kuassa - Job Application",
-    ptKuassaDesc: "Applied for a position at PT Kuassa, a renowned audio plugin company. Although skills didn't fully match their needs at the time, it was a valuable learning experience in the audio software industry.",
+    georgeSyntaxPioneer: "General Software Pioneer — George Syntax",
+    georgeSyntaxDesc: "Pioneering and developing general-purpose software through the George Syntax digital store platform.",
+    georgeSyntaxStore: "Visit George Syntax Store",
     arvinStudio: "Arvin Studio",
     arvinStudioDesc: "Worked at Arvin Studio, gained experience in creative projects and multimedia production, enhancing my technical and creative skills.",
     hurtrockMusic: "Hurtrock Music Store",
@@ -290,7 +292,7 @@ const translations = {
     
     // Footer
     footerTagline: "Entrepreneur • Developer • Musician",
-    copyright: "© 2025 Fajar Julyana. All rights reserved.",
+    copyright: "© 2026 Fajar Julyana. All rights reserved.",
     
     // Time periods
     present: "Present",
@@ -339,8 +341,9 @@ const translations = {
     fajarmandiriDesc: "Основал и в настоящее время управляю бизнесом по оказанию услуг копирования и цифровых услуг, сосредоточившись на обслуживании местного сообщества качественными документальными услугами и цифровыми решениями.",
     qwareFounder: "Основатель QWare.id",
     qwareDesc: "Запустил QWare.id для предоставления программных решений для МСП, специализируясь на POS-системах, управлении инвентарем и инструментах автоматизации бизнеса.",
-    ptKuassaApplication: "PT Kuassa - Заявление о работе",
-    ptKuassaDesc: "Подавал заявление на должность в PT Kuassa, известной компании аудиоплагинов. Хотя навыки не полностью соответствовали их потребностям в то время, это был ценный опыт обучения в индустрии аудиопрограммного обеспечения.",
+    georgeSyntaxPioneer: "Пионер универсального ПО — George Syntax",
+    georgeSyntaxDesc: "Создание и разработка универсального программного обеспечения через платформу George Syntax.",
+    georgeSyntaxStore: "Перейти в магазин George Syntax",
     arvinStudio: "Arvin Studio",
     arvinStudioDesc: "Работал в Arvin Studio, получил опыт в творческих проектах и мультимедийном производстве, улучшая свои технические и творческие навыки.",
     hurtrockMusic: "Hurtrock Music Store",
@@ -439,7 +442,7 @@ const translations = {
     
     // Footer
     footerTagline: "Предприниматель • Разработчик • Музыкант",
-    copyright: "© 2025 Фаджар Джульяна. Все права защищены.",
+    copyright: "© 2026 Фаджар Джульяна. Все права защищены.",
     
     // Time periods
     present: "Настоящее время",
@@ -508,9 +511,52 @@ const translations = {
     opportunitiesDesc: "Obecnie dostępny do projektów freelance, współpracy i partnerstw biznesowych. Stwórzmy razem coś wyjątkowego!",
     startConversation: "Rozpocznij rozmowę",
 
+    // Experience Details
+    fajarmandiriOwner: "Fajar Mandiri Store - Właściciel",
+    fajarmandiriDesc: "Prowadzenie sklepu z usługami ksero, druku i rozwiązań cyfrowych w Lembang.",
+    qwareFounder: "QWare - Założyciel",
+    qwareDesc: "Tworzenie oprogramowania i rozwiązań cyfrowych dla małych i średnich przedsiębiorstw.",
+    georgeSyntaxPioneer: "Pionier Oprogramowania Ogólnego — George Syntax",
+    georgeSyntaxDesc: "Tworzenie i rozwijanie oprogramowania ogólnego przeznaczenia za pośrednictwem sklepu cyfrowego George Syntax.",
+    georgeSyntaxStore: "Odwiedź sklep George Syntax",
+    arvinStudio: "Arvin Studio",
+    arvinStudioDesc: "Praca nad projektami multimedialnymi i technicznymi.",
+    hurtrockMusic: "Hurtrock Music Store",
+    hurtrockDesc: "Wsparcie operacyjne i organizacyjne w branży muzycznej.",
+
+    // Skills & Tags
+    entrepreneurship: "Przedsiębiorczość",
+    businessManagement: "Zarządzanie biznesem",
+    customerService: "Obsługa klienta",
+    softwareDevelopment: "Tworzenie oprogramowania",
+    umkmSolutions: "Rozwiązania dla MŚP",
+    productManagement: "Zarządzanie produktem",
+    multimediaProduction: "Produkcja multimedialna",
+    creativeProjects: "Projekty kreatywne",
+    technicalSkills: "Umiejętności techniczne",
+    operations: "Operacje",
+    musicIndustry: "Branża muzyczna",
+    organization: "Organizacja",
+    programming: "Programowanie",
+    webDevelopment: "Tworzenie stron WWW",
+    audioProgramming: "Programowanie audio",
+    businessSkills: "Umiejętności biznesowe",
+    projectManagement: "Zarządzanie projektami",
+    creative: "Kreatywność",
+    customerRelations: "Relacje z klientami",
+    problemSolving: "Rozwiązywanie problemów",
+    innovation: "Innowacje",
+    viewOnGithub: "Zobacz na GitHub",
+    liveDemo: "Demo na żywo",
+
+    // Time periods
+    present: "Obecnie",
+    year: "Rok",
+    plus: "+",
+
     // Footer
     footerTagline: "Przedsiębiorca • Programista • Muzyk",
-    copyright: "© 2026 Fajar Julyana. Wszelkie prawa zastrzeżone."
+    copyright: "© 2026 Fajar Julyana. Wszelkie prawa zastrzeżone.",
   },
   
   ar: {
@@ -554,8 +600,9 @@ const translations = {
     fajarmandiriDesc: "أسست وأدير حالياً عمل خدمات التصوير والرقمية، مركزاً على خدمة المجتمع المحلي بخدمات وثائق عالية الجودة وحلول رقمية.",
     qwareFounder: "مؤسس QWare.id",
     qwareDesc: "أطلقت QWare.id لتقديم حلول برمجية للمؤسسات الصغيرة والمتوسطة، متخصصاً في أنظمة نقاط البيع وإدارة المخزون وأدوات أتمتة الأعمال.",
-    ptKuassaApplication: "PT Kuassa - طلب وظيفة",
-    ptKuassaDesc: "تقدمت بطلب للحصول على منصب في PT Kuassa، شركة ملحقات صوتية مشهورة. رغم أن المهارات لم تتطابق تماماً مع احتياجاتهم الحالية، كانت تجربة تعلم قيمة في صناعة البرمجيات الصوتية.",
+    georgeSyntaxPioneer: "رائد البرمجيات العامة — George Syntax",
+    georgeSyntaxDesc: "تأسيس وتطوير برمجيات عامة عبر منصة متجر George Syntax الرقمي.",
+    georgeSyntaxStore: "زيارة متجر George Syntax",
     arvinStudio: "أرفين ستوديو",
     arvinStudioDesc: "عملت في أرفين ستوديو، اكتسبت خبرة في المشاريع الإبداعية وإنتاج الوسائط المتعددة، محسناً مهاراتي التقنية والإبداعية.",
     hurtrockMusic: "متجر هورت روك للموسيقى",
@@ -654,7 +701,7 @@ const translations = {
     
     // Footer
     footerTagline: "رائد أعمال • مطور • موسيقي",
-    copyright: "© 2025 فجار جوليانا. جميع الحقوق محفوظة.",
+    copyright: "© 2026 فجار جوليانا. جميع الحقوق محفوظة.",
     
     // Time periods
     present: "الحاضر",
@@ -703,8 +750,9 @@ const translations = {
     fajarmandiriDesc: "Ngadegkeun jeung ayeuna ngurus usaha fotokopi jeung ladenan digital, fokus ngalayanan masarakat lokal kalawan ladenan dokumén kualitas jeung solusi digital.",
     qwareFounder: "Pangadeg QWare.id",
     qwareDesc: "Ngaluncurkeun QWare.id pikeun nyayogiakeun solusi piranti lunak pikeun usaha leutik jeung menengah, khusus dina sistem POS, manajemén inventori, jeung alat otomasi usaha.",
-    ptKuassaApplication: "PT Kuassa - Lamar Gawé",
-    ptKuassaDesc: "Ngalamar posisi di PT Kuassa, perusahaan plugin audio anu kasohor. Sanaos kahlian henteu pinuh cocog jeung kabutuhan maranéhna waktu éta, éta pangalaman diajar anu berharga di industri piranti lunak audio.",
+    georgeSyntaxPioneer: "Perintis Software Umum — George Syntax",
+    georgeSyntaxDesc: "Ngamimitian sareng ngembangkeun rupa-rupa parangkat lunak umum ngalangkungan platform toko digital George Syntax.",
+    georgeSyntaxStore: "Buka Toko George Syntax",
     arvinStudio: "Arvin Studio",
     arvinStudioDesc: "Gawé di Arvin Studio, meunang pangalaman dina proyék kreatif jeung produksi multimédia, ningkatkeun kahlian téknis jeung kreatif abdi.",
     hurtrockMusic: "Hurtrock Music Store",
@@ -803,7 +851,7 @@ const translations = {
     
     // Footer
     footerTagline: "Pangusaha • Developer • Musisi",
-    copyright: "© 2025 Fajar Julyana. Sadaya hak cipta ditangtayungan.",
+    copyright: "© 2026 Fajar Julyana. Sadaya hak cipta ditangtayungan.",
     
     // Time periods
     present: "Ayeuna",
