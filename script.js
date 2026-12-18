@@ -19,11 +19,13 @@ const experienceData = [
     skills: ["softwareDevelopment", "umkmSolutions", "productManagement"],
   },
   {
-    id: "ptkuassa",
-    titleKey: "ptKuassaApplication",
-    descKey: "ptKuassaDesc",
-    period: "2025",
-    skills: ["audioProgramming", "juceFramework", "professionalGrowth"],
+    id: "georgesyntax",
+    titleKey: "georgeSyntaxPioneer",
+    descKey: "georgeSyntaxDesc",
+    period: "November 2026 - present",
+    url: "https://georgesyntax.site/toko",
+    linkLabelKey: "georgeSyntaxStore",
+    skills: ["softwareDevelopment", "productManagement", "entrepreneurship"],
   },
   {
     id: "arvin",
@@ -103,7 +105,8 @@ async function fetchLatestProjects() {
 
 // Utility functions
 function getCurrentTranslation() {
-  return window.translations[currentLanguage];
+  const dict = window.translations || {};
+  return dict[currentLanguage] || dict.id || dict.en || {};
 }
 
 function translate(key) {
@@ -181,7 +184,7 @@ function initLanguageSwitcher() {
 
   // Load saved language preference
   const savedLang = localStorage.getItem("preferred-language");
-  if (savedLang && window.translations[savedLang]) {
+  if (savedLang && window.translations && window.translations[savedLang]) {
     currentLanguage = savedLang;
   }
 }
@@ -276,6 +279,18 @@ function renderExperience() {
           <span class="timeline-period">${exp.period}</span>
         </div>
         <p class="timeline-description">${t[exp.descKey] || exp.descKey}</p>
+        ${
+          exp.url
+            ? `
+          <div class="timeline-link-wrap">
+            <a href="${exp.url}" class="timeline-link" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i>
+              ${t[exp.linkLabelKey] || exp.url}
+            </a>
+          </div>
+        `
+            : ""
+        }
         <div class="timeline-skills">
           ${exp.skills
             .map(
@@ -485,7 +500,7 @@ window.addEventListener("error", (e) => {
 // Expose some functions globally for debugging
 window.portfolioDebug = {
   changeLanguage: (lang) => {
-    if (window.translations[lang]) {
+    if (window.translations && window.translations[lang]) {
       currentLanguage = lang;
       updatePageLanguage();
     }
