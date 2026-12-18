@@ -511,7 +511,7 @@ const translations = {
     // Footer
     footerTagline: "Przedsiębiorca • Programista • Muzyk",
     copyright: "© 2026 Fajar Julyana. Wszelkie prawa zastrzeżone."
-  }
+  },
   
   ar: {
     // Navigation
