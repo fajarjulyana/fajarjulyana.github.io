@@ -446,6 +446,72 @@ const translations = {
     year: "Год",
     plus: "+",
   },
+
+  pl: {
+    // Navigation
+    home: "Strona główna",
+    about: "O mnie",
+    experience: "Doświadczenie",
+    skills: "Umiejętności",
+    projects: "Projekty",
+    contact: "Kontakt",
+
+    // Hero
+    heroTitle: "Cześć, jestem Fajar Julyana",
+    heroSubtitle: "Przedsiębiorca i Full-Stack Developer z Lembang w Zachodniej Jawie. Tworzę rozwiązania cyfrowe i rozwijam biznes.",
+    entrepreneurLabel: "Przedsiębiorca",
+    programmerLabel: "Programista",
+    musicianLabel: "Muzyk",
+    getInTouch: "Skontaktuj się",
+    viewProjects: "Zobacz projekty",
+    availableForProjects: "Dostępny do projektów",
+
+    // About
+    aboutTitle: "O mnie",
+    aboutSubtitle: "Urodzony w Lembang 30 lipca 1999 roku. Jestem przedsiębiorcą i programistą z pasją do muzyki i technologii.",
+    personalBackground: "Życiorys",
+    born: "Urodzony: 30 lipca 1999 w Lembang, Zachodnia Jawa",
+    education: "Edukacja: SMK Bina Wisata Lembang - Inżynieria Oprogramowania (2017)",
+    currentBusiness: "Obecny biznes: Fajar Mandiri Store - Usługi ksero i cyfrowe",
+    interestsHobbies: "Zainteresowania i hobby",
+    guitarPlaying: "Gra na gitarze",
+    electronics: "Elektronika",
+    coding: "Programowanie",
+    reading: "Czytanie",
+    missionVision: "Misja i wizja",
+    missionText: "Łączenie technologii z biznesem, tworzenie rozwiązań cyfrowych wspierających małe i średnie przedsiębiorstwa oraz budowanie zrównoważonego lokalnego ekosystemu biznesowego w Lembang i okolicach.",
+
+    // Experience
+    experienceTitle: "Ścieżka zawodowa",
+    experienceSubtitle: "Moja kariera i doświadczenie zawodowe",
+
+    // Skills
+    skillsTitle: "Umiejętności i technologie",
+    skillsSubtitle: "Technologie i narzędzia, z którymi pracuję",
+
+    // Projects
+    projectsTitle: "Wybrane projekty",
+    projectsSubtitle: "Rzeczywiste projekty programistyczne z mojego repozytorium GitHub",
+
+    // Contact
+    contactTitle: "Połączmy się",
+    contactSubtitle: "Gotowy do współpracy lub omówienia kolejnego projektu? Skontaktuj się ze mną przez jeden z poniższych kanałów.",
+    whatsapp: "WhatsApp",
+    businessLabel: "Biznes",
+    location: "Lokalizacja",
+    followMe: "Obserwuj mnie online",
+    github: "GitHub",
+    linkedin: "LinkedIn",
+    instagram: "Instagram",
+    youtube: "YouTube",
+    openForOpportunities: "Otwarty na możliwości",
+    opportunitiesDesc: "Obecnie dostępny do projektów freelance, współpracy i partnerstw biznesowych. Stwórzmy razem coś wyjątkowego!",
+    startConversation: "Rozpocznij rozmowę",
+
+    // Footer
+    footerTagline: "Przedsiębiorca • Programista • Muzyk",
+    copyright: "© 2026 Fajar Julyana. Wszelkie prawa zastrzeżone."
+  }
   
   ar: {
     // Navigation
